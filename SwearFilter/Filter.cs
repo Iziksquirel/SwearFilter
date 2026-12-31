@@ -12,7 +12,7 @@ internal sealed unsafe class Filter : IDisposable
 {
     private const string ListSig = "55 41 57 41 56 41 55 41 54 56 57 53 48 81 EC 88 00 00 00 48 8D AC 24 80 00 00 00 48 C7 45 00 FE FF FF FF 44 89 C3 48 89 D7 48 89 CE";
     private const string NotesKey = "ChaosGate.SwearFilter.Notes";
-    private const long List = 0x1406AF8F0, Place = 0x1406C40E0, Back = 0x1406C40E7;       // in 0.1.825a
+    private const long List = 0x1406C2EA0, Place = 0x1406D7DF0, Back = 0x1406D7DF7;       // in 0.1.825a
 
     private void** _words;                                            // where the code finds the word list; null = off
     private CodePatch? _patch;

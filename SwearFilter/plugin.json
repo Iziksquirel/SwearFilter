@@ -2,7 +2,7 @@
   "InternalName": "SwearFilter",
   "Name": "Swear Filter",
   "Author": "Izik",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Description": "Puts stars over swear words and slurs in the chat box and speech bubbles, on your own screen only. Add your own words, or leave some alone, in the settings.",
   "Assembly": "SwearFilter.dll",
   "Tags": [
@@ -11,5 +11,5 @@
     "language"
   ],
   "ApiLevel": 18,
-  "Changelog": "1.0.0: first public version."
+  "Changelog": "1.0.1: works with the game update of December 31, 2026.\n1.0.0: first public version."
 }

@@ -27,7 +27,7 @@ One instruction is replaced with `GameMemory.PatchCode` by a jump to a block wri
 - [`Words.cs`](SwearFilter/Words.cs) has the word lists, so it contains swear words and slurs.
 - [`swear.c`](dev/swear.c) and [`entry.s`](dev/entry.s) are the source of the machine code in `Code.cs`. [`build.py`](dev/build.py) builds it with GCC.
 
-Made for client 0.1.825a. It is added only if the game code it relies on is exactly as in that version. After a game update it does nothing until it is updated, and a message says so.
+Made for client 0.1.825a as updated on December 31, 2026. It is added only if the game code it relies on is exactly as in that version. After a game update it does nothing until it is updated, and a message says so.
 
 ## Build
 

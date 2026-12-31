@@ -9,10 +9,10 @@ run('gcc','-c','entry.s','-o','/tmp/fe.o')
 run('ld','-z','noexecstack','--no-warn-rwx-segments','-T','swear.ld','/tmp/fe.o','/tmp/fc.o','-o','/tmp/fm.elf'); run('objcopy','-O','binary','/tmp/fm.elf','/tmp/fm.bin')
 b=open('/tmp/fm.bin','rb').read(); assert len(b)<=4096
 rd=lambda a,n:d[a-0x140001000+0x400:][:n]                     # all addresses are in the code section, client 0.1.825a
-BASE,AT=0x1406AF8F0,0x1406C40E0
+BASE,AT=0x1406C2EA0,0x1406D7DF0
 assert AT//8==(AT+4)//8                                       # ChaosGate changes at most 8 bytes in one aligned block
-# What it relies on. The places that Party Chat Bubbles (4116, 4118) and Flash Mail (41A9) change are left out.
-S=[('messages that arrived',AT,48),('each message',0x1406C411D,38),('text of a message',0x1406C423B,27),('text in the log',0x1407E84F0,54)]
+# What it relies on. The places that Party Chat Bubbles (8366, 8369) and Flash Mail (83F9) change are left out.
+S=[('messages that arrived',AT,41),('each message',0x1406D836E,38),('text of a message',0x1406D848C,27),('text in the log',0x140797980,54)]
 hx=lambda x:', '.join(f'0x{c:02X}' for c in x)
 rows=lambda x,p,n=24:(',\n'+p).join(hx(x[i:i+n]) for i in range(0,len(x),n))
 open(join(sys.argv[2],'Code.cs'),'w').write('''namespace SwearFilter;

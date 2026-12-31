@@ -2,8 +2,8 @@
 .intel_syntax noprefix
 .section .entry,"ax"
 .long arrived, T, 0, 0
-# 0x1406C40E0: the game is about to go through the chat messages that have just arrived, to log them and make bubbles.
-# [rbp+0x1428] = what arrived: messages at +0x50, how many at +0x58
+# 0x1406D7DF0: the game is about to go through the chat messages that have just arrived, to log them and make bubbles.
+# [rbp+0x1448] = what arrived: messages at +0x50, how many at +0x58
 arrived:
     push rcx
     push rdx
@@ -12,7 +12,7 @@ arrived:
     push r10
     push r11
     sub rsp, 0x20
-    mov rax, [rbp+0x1428]
+    mov rax, [rbp+0x1448]
     mov rcx, [rax+0x50]
     mov rdx, [rax+0x58]
     mov r8, [rip+T]
@@ -25,7 +25,7 @@ arrived:
     pop r8
     pop rdx
     pop rcx
-    mov rax, [rbp+0x1428]
+    mov rax, [rbp+0x1448]
     jmp [rip+T+8]
 .section .table,"a"
 .globl T
